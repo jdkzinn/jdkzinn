@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/jdkzinn" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=2"><img alt="Deryk Silva's GitHub Profile" src="light_mode.svg?v=2"></picture></a>
+  <a href="https://github.com/jdkzinn" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=3"><img alt="Deryk Silva's GitHub Profile" src="light_mode.svg?v=3"></picture></a>
 </p>
 
 <p align="center">
