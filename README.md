@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=9745F5&height=130&section=header&text=Deryk%20Silva&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Deryk Silva" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=9745F5&center=true&vCenter=true&width=700&lines=Application+Developer+%40+IBM;Trabalhando+com+o+projeto+Ita%C3%B9+Unibanco;Backend+%7C+AWS+%7C+Java+%7C+Python" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=9745F5&center=true&vCenter=true&width=700&lines=Application+Developer+%40+IBM;Trabalhando+com+o+projeto+Ita%C3%BA+Unibanco;Backend+%7C+AWS+%7C+Java+%7C+Python" alt="Typing SVG" />
   </a>
 </div>
 
