@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jdkzinn" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/portfolio_dark.svg"><img alt="Portfolio" src="assets/links/portfolio_light.svg"></picture></a>
+  <a href="https://github.com/jdkzinn" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/portfolio_dark.svg?v=4"><img alt="Portfolio" src="assets/links/portfolio_light.svg?v=4"></picture></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/deryk-silva/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin_dark.svg"><img alt="LinkedIn" src="assets/links/linkedin_light.svg"></picture></a>
   &nbsp;
